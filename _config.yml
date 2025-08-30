@@ -1,0 +1,33 @@
+title: Little Chef
+description: AI-Powered Recipe Management for iOS
+url: "https://lucakaufmann.github.io"
+baseurl: "/little-chef-pages"
+
+# Build settings
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+# Site settings
+author:
+  name: "Little Chef Team"
+  email: "support@littlechef.app"
+
+# Navigation
+header_pages:
+  - support.md
+  - privacy.md
+
+# SEO
+lang: en
+twitter:
+  username: "littlechefapp"
+  card: summary
+
+# App Store settings
+app:
+  name: "Little Chef"
+  store_id: "your_app_store_id"
+  store_url: "https://apps.apple.com/app/little-chef/idyour_app_store_id"
